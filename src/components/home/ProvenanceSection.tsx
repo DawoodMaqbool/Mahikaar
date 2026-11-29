@@ -3,23 +3,23 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 
 const qualityMatrix = [
   {
-    term: "Hand-Constructed",
-    detail: "Construction carried out by hand throughout",
+    term: "Handcrafted Construction",
+    detail: "Traditional shoemaking techniques carried out by skilled craftsmen.",
     icon: "pan_tool",
   },
   {
     term: "Goodyear Welted",
-    detail: "Welted construction, with the work carried out by hand",
+    detail: "Hand-executed welted construction, with an emphasis on precision and structural integrity.",
     icon: "straighten",
   },
   {
-    term: "Material Selection",
-    detail: "A range of leathers and finishes, discussed per project",
+    term: "Considered Materials",
+    detail: "Leather types, textures and finishes selected according to each design's requirements.",
     icon: "layers",
   },
   {
-    term: "Client Branding",
-    detail: "Agreed branding and customisation options",
+    term: "Your Brand Identity",
+    detail: "Private-label branding and customisation aligned with your collection.",
     icon: "eco",
   },
 ];
@@ -28,7 +28,7 @@ const metrics = [
   { value: "12 Pairs", label: "Minimum per Design & Colour" },
   { value: "2–3 Weeks", label: "Sample Development" },
   { value: "2–4 Weeks", label: "Bulk Production" },
-  { value: "Made to Order", label: "Goodyear Welted by Hand" },
+  { value: "Goodyear Welted by Hand", label: "Construction" },
 ];
 
 type ProvenanceSectionProps = {
@@ -73,17 +73,20 @@ export function ProvenanceSection({
         <div className="measure-body space-y-6">
           <Eyebrow>About Mahikaar</Eyebrow>
           <Heading className="type-headline-xl text-on-surface measure-headline">
-            A Workshop Approach to Footwear.
+            Rooted in Craftsmanship. Made for Your Brand.
           </Heading>
           <p className="type-body-lg text-on-surface-variant measure-intro">
-            Mahikaar is a made-to-order footwear business in Lahore, Pakistan, serving
-            international B2B buyers. Our craftsmen make Goodyear welted leather footwear
-            by hand in our workshop.
+            Mahikaar brings traditional shoemaking craftsmanship to contemporary footwear
+            brands, boutiques and retailers seeking made-to-order Goodyear welted leather
+            footwear. Based in Lahore, Pakistan, we work with skilled craftsmen who construct
+            footwear by hand, combining established techniques, carefully selected materials
+            and attention to detail.
           </p>
           <p className="type-body-md text-on-surface-variant">
-            Our team stays involved from pattern cutting to the finished shoe. Materials,
-            finishes and customisation are confirmed before production begins, with clear
-            communication throughout your order.
+            Our role extends beyond coordinating production. We remain involved throughout the
+            process, from reviewing design requirements and material selection to overseeing
+            workmanship and final inspection. Our focus is straightforward: to deliver footwear
+            that reflects your brand&apos;s design, specifications and expectations.
           </p>
         </div>
 
@@ -110,10 +113,10 @@ export function ProvenanceSection({
             ))}
           </dl>
           <p className="type-body-sm text-on-surface-variant measure-body">
-            Timelines are approximate. Sample development follows agreement of the design and
-            materials; bulk production follows sample approval and agreed specifications and
-            commercial arrangements. Timing depends on the design, material availability and
-            seasonal demand.
+            Timelines are indicative. Sample development follows confirmation of the design and
+            materials, while bulk production begins after sample approval, agreement of
+            specifications and commercial arrangements. Production schedules depend on design
+            complexity, material availability and seasonal demand.
           </p>
         </div>
       </Container>

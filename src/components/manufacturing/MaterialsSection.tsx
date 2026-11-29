@@ -17,9 +17,11 @@ export function MaterialsSection() {
               Leather &amp; Material Options
             </h2>
             <p className="type-body-md text-on-surface-variant">
-              Leather types, textures, colours and finishes are discussed for
-              each design and its intended use. Availability depends on the
-              material and order quantity, and is confirmed for each order.
+              The character of a shoe begins with its materials. We offer a
+              range of leather types, textures, tanning methods and finishes to
+              complement your collection&apos;s design and intended use.
+              Selections are confirmed according to material availability,
+              suitability and order requirements.
             </p>
           </div>
           <div className="type-body-sm text-on-surface-variant">
@@ -63,12 +65,11 @@ export function MaterialsSection() {
         </div>
 
         <p className="measure-body type-body-sm text-on-surface-variant leading-relaxed">
-          These are examples of what can be discussed, not a fixed stock list.
-          Some materials, including selected crust leather and patina options,
-          may require a certain quantity to be sourced or processed, and not
-          every material is available for every design. Additional leather
-          options can be discussed, subject to confirming the exact material,
-          sourcing and specifications.
+          These materials represent available possibilities rather than a
+          fixed stock catalogue. Certain leathers and specialised finishes may
+          require additional sourcing, minimum quantities or processing time.
+          Material availability, suitability and any additional costs are
+          confirmed before production.
         </p>
       </Container>
     </section>

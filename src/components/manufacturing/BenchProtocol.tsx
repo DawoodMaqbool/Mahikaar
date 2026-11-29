@@ -66,9 +66,7 @@ function StageRow({
   const [lead, ...more] = stage.media ?? [];
 
   return (
-    <li
-      className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center border-t border-outline-variant pt-10 lg:pt-12"
-    >
+    <li className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center border-t border-outline-variant pt-10 lg:pt-12">
       {/* Text always comes first on mobile; on desktop the media alternates sides. */}
       <div
         className={`min-w-0 space-y-5 ${lead ? "lg:col-span-5" : "lg:col-span-12 measure-body"} ${
@@ -92,18 +90,13 @@ function StageRow({
         >
           {stage.title}
         </h3>
-        <p className="type-body-sm text-secondary">
-          {stage.subtitle}
-        </p>
+        <p className="type-body-sm text-secondary">{stage.subtitle}</p>
         <p className="type-body-md text-on-surface-variant leading-relaxed">
           {stage.text}
         </p>
         <ul className="pt-2 flex flex-wrap gap-x-5 gap-y-2">
           {stage.tags.map((tag) => (
-            <li
-              key={tag}
-              className="type-body-sm text-on-surface-variant"
-            >
+            <li key={tag} className="type-body-sm text-on-surface-variant">
               {tag}
             </li>
           ))}
@@ -114,10 +107,7 @@ function StageRow({
         <div
           className={`lg:col-span-7 min-w-0 space-y-4 ${imageFirst ? "lg:order-1" : ""}`}
         >
-          <MediaFrame
-            item={lead}
-            className="aspect-[4/3]"
-          />
+          <MediaFrame item={lead} className="aspect-[4/3]" />
           {more.length > 0 && (
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
               {more.map((item) => (
@@ -147,14 +137,16 @@ export function BenchProtocol() {
             From Pattern to Finished Shoe
           </h2>
           <p className="type-body-md text-on-surface-variant">
-            Our shoemaking team works through seven stages in our workshop, with
-            Goodyear welted construction carried out by hand and each stage
-            overseen by our team.
+            True craftsmanship requires patience, precision and an understanding
+            of the materials. Mahikaar team follows a seven-stage process that
+            combines traditional handwork with careful preparation and
+            finishing. Each stage contributes to the structure, character and
+            appearance of the completed shoe.
           </p>
           <p className="type-body-sm text-on-surface-variant">
-            The images below are illustrations of each stage. Photographs and
-            videos from our workshop, including your own order in progress, can be provided on
-            request.
+            The following images illustrate the manufacturing process.
+            Photographs and videos from our workshop, including production
+            progress for individual orders, can be discussed upon request.
           </p>
         </div>
 

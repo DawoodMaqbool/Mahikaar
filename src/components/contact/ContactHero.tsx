@@ -9,12 +9,13 @@ export function ContactHero() {
         <div className="measure-body space-y-6">
           <h1 className="type-headline-xl text-on-surface measure-headline">Speak With Our Team</h1>
           <p className="type-body-lg text-on-surface-variant measure-intro">
-            Email or call our team with general questions about footwear requirements,
-            custom designs and private-label production.
+            Have a question about made-to-order footwear, custom designs or private-label
+            manufacturing? Get in touch with our team to discuss your requirements, explore
+            production possibilities or learn more about working with Mahikaar.
           </p>
           <div className="space-y-4 pt-2">
             <p className="type-body-sm text-on-surface-variant">
-              Have a specific footwear project in mind? Share your brief through Request a Quote.
+              For a specific footwear project, you can share your details directly through our quotation form.
             </p>
             <Link href={routes.quote} className="action-primary">Request a Quote</Link>
           </div>

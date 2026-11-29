@@ -2,9 +2,9 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 
 const highlights = [
-  { label: "Minimum Order", value: "12 Pairs", note: "Per design & colour" },
-  { label: "Standard", value: "Goodyear", note: "Welted, made by hand" },
-  { label: "Production", value: "Our Workshop", note: "Overseen by our team throughout", wide: true },
+  { label: "Minimum Order", value: "12 Pairs", note: "Per design and colour" },
+  { label: "Construction", value: "Goodyear Welted", note: "Hand-executed craftsmanship" },
+  { label: "Production", value: "Our Workshop", note: "Overseen throughout by the Mahikaar team", wide: true },
 ];
 
 export function QuoteHero() {
@@ -16,9 +16,11 @@ export function QuoteHero() {
             Tell Us About Your Footwear Project
           </h1>
           <p className="type-body-lg text-on-surface-variant measure-intro">
-            Share your footwear requirements, custom design or private-label production brief.
-            You do not need a complete technical specification or technical pack to get started;
-            our team can discuss your design, quantity and production needs with you.
+            Developing a private-label footwear collection or exploring a new design? Share your
+            requirements with our team to discuss materials, customisation, sampling and
+            production possibilities. A technical pack is not required for an initial enquiry.
+            You can begin with a reference style, existing sample, sketch or brief description of
+            your concept.
           </p>
           <dl className="pt-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-on-surface">
             {highlights.map((item) => (

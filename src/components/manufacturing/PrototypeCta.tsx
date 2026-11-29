@@ -3,9 +3,15 @@ import { Container } from "@/components/ui/Container";
 import { routes } from "@/lib/site";
 
 const phases = [
-  { label: "Sample development", days: "Approx. 2–3 weeks" },
-  { label: "Sample, fit & leather approval", days: "By your team" },
-  { label: "Bulk production after approval", days: "Approx. 2–4 weeks" },
+  {
+    label: "Sample Development",
+    days: "Approximately 2–3 weeks following confirmation of design and materials.",
+  },
+  { label: "Sample, Fit & Leather Approval", days: "Reviewed and approved by your team." },
+  {
+    label: "Bulk Production",
+    days: "Approximately 2–4 weeks following sample approval and confirmation of production arrangements.",
+  },
 ];
 
 export function PrototypeCta() {
@@ -22,13 +28,15 @@ export function PrototypeCta() {
 
               </div>
               <h2 className="type-headline-lg text-surface">
-                From design reference to physical sample.
+                From Design Reference to Physical Sample
               </h2>
               <p className="type-body-lg text-outline-variant measure-intro">
-                Sampling allows designers, creative directors, and private
-                labels to test fit, leather, and finishing before commissioning
-                production. Timelines are indicative and depend on the style,
-                material availability and seasonal demand.
+                A physical sample allows your team to evaluate the design, fit,
+                materials, construction and finishing before proceeding with bulk
+                production. Our workshop develops samples according to the agreed
+                requirements, with adjustments discussed during the review and
+                approval process. Timelines are indicative and depend on design
+                complexity, material availability and seasonal demand.
               </p>
               <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <Link
@@ -77,8 +85,8 @@ export function PrototypeCta() {
                 <span className="text-surface font-medium type-body-sm">
                   Shipping &amp; Delivery:
                 </span>{" "}
-                Arrangements and timings are discussed and agreed for each
-                order.
+                Arrangements and delivery expectations are discussed and
+                confirmed for each order.
               </p>
             </div>
           </div>

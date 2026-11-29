@@ -1,6 +1,12 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type FormEvent,
+  type ReactNode,
+} from "react";
 import { enquiryFields, submitEnquiry } from "@/lib/enquiries/client";
 import { useQuoteAttachments } from "./useQuoteAttachments";
 import { QuoteAttachments } from "./QuoteAttachments";
@@ -10,14 +16,26 @@ const inputClass =
   "w-full min-w-0 min-h-12 px-4 py-3 border border-outline bg-surface-container-low text-on-surface placeholder:text-on-surface-variant placeholder:opacity-100 type-body-md focus:bg-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ink";
 const labelClass = "block type-body-sm font-medium text-on-surface";
 
-function SectionHeading({ tag, title, description }: { tag: string; title: string; description?: string }) {
+function SectionHeading({
+  tag,
+  title,
+  description,
+}: {
+  tag: string;
+  title: string;
+  description?: string;
+}) {
   return (
     <div className="space-y-2">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
         <h2 className="type-headline-md text-on-surface">{title}</h2>
-        <span className="type-eyebrow text-secondary uppercase shrink-0">{tag}</span>
+        <span className="type-eyebrow text-secondary uppercase shrink-0">
+          {tag}
+        </span>
       </div>
-      {description && <p className="type-body-sm text-on-surface-variant">{description}</p>}
+      {description && (
+        <p className="type-body-sm text-on-surface-variant">{description}</p>
+      )}
     </div>
   );
 }
@@ -31,14 +49,28 @@ type TextFieldProps = {
   className?: string;
 };
 
-function TextField({ id, label, type = "text", placeholder, required, className = "" }: TextFieldProps) {
+function TextField({
+  id,
+  label,
+  type = "text",
+  placeholder,
+  required,
+  className = "",
+}: TextFieldProps) {
   return (
     <div className={`space-y-2 ${className}`}>
       <label className={labelClass} htmlFor={id}>
         {label}
         {required ? " *" : " (optional)"}
       </label>
-      <input id={id} name={id} type={type} placeholder={placeholder} required={required} className={inputClass} />
+      <input
+        id={id}
+        name={id}
+        type={type}
+        placeholder={placeholder}
+        required={required}
+        className={inputClass}
+      />
     </div>
   );
 }
@@ -52,7 +84,14 @@ type SelectFieldProps = {
   required?: boolean;
 };
 
-function SelectField({ id, label, placeholder, icon, options, required }: SelectFieldProps) {
+function SelectField({
+  id,
+  label,
+  placeholder,
+  icon,
+  options,
+  required,
+}: SelectFieldProps) {
   return (
     <div className="space-y-2">
       <label className={labelClass} htmlFor={id}>
@@ -93,7 +132,13 @@ type OptionCardProps = {
   defaultChecked?: boolean;
 };
 
-function OptionCard({ name, value, title, description, defaultChecked }: OptionCardProps) {
+function OptionCard({
+  name,
+  value,
+  title,
+  description,
+  defaultChecked,
+}: OptionCardProps) {
   return (
     <label className="relative min-h-12 min-w-0 flex items-start gap-3 p-4 border border-outline bg-surface-container-low cursor-pointer hover:bg-surface-container has-checked:border-secondary has-focus-visible:ring-2 has-focus-visible:ring-ink">
       <input
@@ -104,14 +149,26 @@ function OptionCard({ name, value, title, description, defaultChecked }: OptionC
         className="mt-1 accent-ink w-4 h-4 shrink-0 focus:outline-none"
       />
       <span>
-        <span className="type-body-sm font-medium text-on-surface block">{title}</span>
-        <span className="type-body-sm text-on-surface-variant block mt-0.5">{description}</span>
+        <span className="type-body-sm font-medium text-on-surface block">
+          {title}
+        </span>
+        <span className="type-body-sm text-on-surface-variant block mt-0.5">
+          {description}
+        </span>
       </span>
     </label>
   );
 }
 
-function OptionGroup({ legend, className, children }: { legend: string; className: string; children: ReactNode }) {
+function OptionGroup({
+  legend,
+  className,
+  children,
+}: {
+  legend: string;
+  className: string;
+  children: ReactNode;
+}) {
   return (
     <fieldset className="min-w-0">
       <legend className="sr-only">{legend}</legend>
@@ -121,40 +178,72 @@ function OptionGroup({ legend, className, children }: { legend: string; classNam
 }
 
 const typologies = [
-  { value: "oxfords", title: "Oxfords", description: "Balmoral, Adelaide, Plain-Toe" },
-  { value: "brogues", title: "Full & Semi Brogues", description: "Wingtip, Medallion, Gimping" },
-  { value: "chelsea", title: "Chelsea Boots", description: "Wholecut and classic Chelsea styles" },
-  { value: "loafers", title: "Penny Loafers", description: "Unlined / Lined Hand-Stitched Apron" },
-  { value: "monkstraps", title: "Monkstraps", description: "Single & double buckle" },
-  { value: "bespoke_silhouette", title: "Your Own Design", description: "From a reference, sample or sketch" },
+  {
+    value: "oxfords",
+    title: "Oxfords",
+    description: "Balmoral, Adelaide and plain-toe styles",
+  },
+  {
+    value: "brogues",
+    title: "Full & Semi Brogues",
+    description:
+      "Wingtips, decorative perforations and traditional brogue detailing",
+  },
+  {
+    value: "chelsea",
+    title: "Chelsea Boots",
+    description: "Classic and wholecut Chelsea styles",
+  },
+  {
+    value: "loafers",
+    title: "Penny Loafers",
+    description:
+      "Lined and unlined options, including hand-stitched apron styles",
+  },
+  {
+    value: "monkstraps",
+    title: "Monkstraps",
+    description: "Single and double-buckle designs",
+  },
+  {
+    value: "bespoke_silhouette",
+    title: "Your Own Design",
+    description:
+      "Developed from a reference image, physical sample, sketch or technical pack",
+  },
 ];
 
 const brandingOptions = [
   {
     value: "insole_emboss",
     title: "Custom Insole Debossing",
-    description: "Hot-foil stamping or blind deboss, subject to feasibility",
+    description:
+      "Your brand's logo or identity applied to the insole, using suitable methods such as blind debossing or hot-foil stamping, subject to feasibility.",
   },
   {
     value: "packaging",
     title: "Branded Packaging",
-    description: "Branded shoe boxes and dust bags, discussed separately",
+    description:
+      "Custom shoe boxes and dust bags can be discussed separately, with available options and costs confirmed per project.",
   },
   {
     value: "hardware",
     title: "Branded Hardware",
-    description: "Buckles, eyelets or heel plates, subject to feasibility",
+    description:
+      "Buckles, eyelets or other hardware details can be discussed according to design requirements and sourcing availability.",
   },
   {
     value: "bespoke_lasts",
     title: "Sizing Requirements",
-    description: "Standard UK sizes 6–12. Other sizing can be discussed",
+    description:
+      "Standard UK sizes 6–12, with mixed sizes and half sizes available. Other sizing and fit requirements can be discussed for individual projects.",
   },
 ];
 
 export function QuoteForm() {
   const attachments = useQuoteAttachments();
-  const showAttachments = attachments.available && !attachments.checkingAvailability;
+  const showAttachments =
+    attachments.available && !attachments.checkingAvailability;
   const confirmationRef = useRef<HTMLDivElement>(null);
   const [submitted, setSubmitted] = useState(false);
 
@@ -176,7 +265,9 @@ export function QuoteForm() {
 
   useEffect(() => {
     if (submitted) {
-      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
       confirmationRef.current?.scrollIntoView({
         behavior: reduceMotion ? "instant" : "smooth",
         block: "center",
@@ -194,15 +285,32 @@ export function QuoteForm() {
     busy.current = true;
     setPending(true);
     try {
-      const references = await attachments.prepare(typeof fields.website === "string" ? fields.website : "");
-      const payload = { ...fields, ...(references ? { attachments: references } : {}) };
+      const references = await attachments.prepare(
+        typeof fields.website === "string" ? fields.website : "",
+      );
+      const payload = {
+        ...fields,
+        ...(references ? { attachments: references } : {}),
+      };
       const body = JSON.stringify(payload);
-      if (attempt.current.body !== body) attempt.current = { body, id: crypto.randomUUID() };
-      await submitEnquiry({ ...payload, source: "Request a Quote", submissionId: attempt.current.id });
+      if (attempt.current.body !== body)
+        attempt.current = { body, id: crypto.randomUUID() };
+      await submitEnquiry({
+        ...payload,
+        source: "Request a Quote",
+        submissionId: attempt.current.id,
+      });
       setSubmitted(true);
     } catch (error) {
-      setError(error instanceof Error && error.name !== "TimeoutError" ? error.message : "We could not confirm submission. Please retry; your details have been kept.");
-    } finally { busy.current = false; setPending(false); }
+      setError(
+        error instanceof Error && error.name !== "TimeoutError"
+          ? error.message
+          : "We could not confirm submission. Please retry; your details have been kept.",
+      );
+    } finally {
+      busy.current = false;
+      setPending(false);
+    }
   }
 
   return (
@@ -214,14 +322,44 @@ export function QuoteForm() {
         aria-busy={pending}
         onSubmit={handleSubmit}
       >
-        <div hidden aria-hidden="true"><label>Leave blank<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
+        <div hidden aria-hidden="true">
+          <label>
+            Leave blank
+            <input name="website" tabIndex={-1} autoComplete="off" />
+          </label>
+        </div>
         <div className="space-y-6">
-          <SectionHeading tag="Required" title="About You" />
+          <SectionHeading
+            tag="Required"
+            title="About You"
+            description="These details help our team understand your business and respond to your enquiry."
+          />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <TextField id="fullName" label="Name" placeholder="Your full name" required />
-            <TextField id="companyName" label="Brand / Company" placeholder="Your brand or company name" required />
-            <TextField id="businessEmail" label="Business Email" type="email" placeholder="you@yourbrand.com" required />
-            <TextField id="territory" label="Country" placeholder="e.g. United Kingdom" required />
+            <TextField
+              id="fullName"
+              label="Name"
+              placeholder="Your full name"
+              required
+            />
+            <TextField
+              id="companyName"
+              label="Brand / Company"
+              placeholder="Your brand or company name"
+              required
+            />
+            <TextField
+              id="businessEmail"
+              label="Business Email"
+              type="email"
+              placeholder="you@yourbrand.com"
+              required
+            />
+            <TextField
+              id="territory"
+              label="Country"
+              placeholder="e.g. United Kingdom"
+              required
+            />
           </div>
         </div>
 
@@ -229,13 +367,22 @@ export function QuoteForm() {
           <SectionHeading
             tag="Optional"
             title="Your Enquiry"
-            description="Share whatever you already know. Anything left blank can be discussed with our team."
+            description="Tell us about your intended footwear collection. You can provide as much detail as you currently have; anything not yet decided can be discussed with our team."
           />
           <fieldset className="min-w-0 space-y-3">
-            <legend className={labelClass}>Styles you are interested in (optional)</legend>
+            <legend className={labelClass}>
+              Styles You&apos;re Interested In
+            </legend>
+            <p className="type-body-sm text-on-surface-variant">
+              Select any that apply.
+            </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
               {typologies.map((option) => (
-                <OptionCard key={option.value} name="footwearType" {...option} />
+                <OptionCard
+                  key={option.value}
+                  name="footwearType"
+                  {...option}
+                />
               ))}
             </div>
           </fieldset>
@@ -255,7 +402,10 @@ export function QuoteForm() {
               ]}
             />
             <p className="type-body-sm text-on-surface-variant">
-              Production orders start at 12 pairs per design and colour, with mixed sizes allowed.
+              Select your approximate requirement. Minimum production order: 12
+              pairs per design and colour, with mixed sizes permitted. Sample
+              development can be discussed separately before placing a
+              production order.
             </p>
           </div>
           <div className="space-y-2">
@@ -266,7 +416,7 @@ export function QuoteForm() {
               id="projectDescription"
               name="projectDescription"
               rows={5}
-              placeholder="Tell us about the shoes you have in mind: styles, materials, colours, or anything else that helps us understand your brand."
+              placeholder="Tell us about your design ideas, intended collection, preferred materials or any specific requirements. A short description is sufficient to begin the conversation."
               className={inputClass}
             />
           </div>
@@ -276,12 +426,12 @@ export function QuoteForm() {
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-6 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-ink [&::-webkit-details-marker]:hidden">
             <span>
               <span className="type-label-md uppercase tracking-wider text-on-surface block">
-                Already have more details?
+                Already Have More Details?
               </span>
               <span className="type-body-sm text-on-surface-variant block mt-0.5">
                 {showAttachments
                   ? "Delivery timing, branding, size notes or design files. All optional."
-                  : "Delivery timing, branding or size notes. All optional."}
+                  : "You can provide additional information about delivery expectations, branding, sizing and materials in the optional sections below."}
               </span>
             </span>
             <Icon
@@ -307,7 +457,9 @@ export function QuoteForm() {
                 ]}
               />
               <p className="type-body-sm text-on-surface-variant">
-                Timelines are confirmed once specifications are agreed.
+                Select the timeframe that best reflects your plans. Production
+                schedules are confirmed once the design, materials and
+                specifications have been agreed.
               </p>
             </div>
 
@@ -315,23 +467,41 @@ export function QuoteForm() {
               <SectionHeading
                 tag="Optional"
                 title="Branding & Customisation"
-                description="Availability and any additional costs are confirmed before an order is finalised."
+                description="We offer private-label branding and selected customisation options to align the footwear with your collection. Availability, feasibility and any additional costs are confirmed before production."
               />
-              <OptionGroup legend="Branding and customisation options" className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <OptionGroup
+                legend="Branding and customisation options"
+                className="grid grid-cols-1 md:grid-cols-2 gap-4"
+              >
                 {brandingOptions.map((option) => (
-                  <OptionCard key={option.value} name="brandingOption" {...option} />
+                  <OptionCard
+                    key={option.value}
+                    name="brandingOption"
+                    {...option}
+                  />
                 ))}
               </OptionGroup>
             </div>
 
             <div className="space-y-6">
-              <SectionHeading tag="Optional" title={showAttachments ? "Design Files & Specifications" : "Project Specifications"} />
+              <SectionHeading
+                tag="Optional"
+                title={
+                  showAttachments
+                    ? "Design Files & Specifications"
+                    : "Project Specifications"
+                }
+              />
               <TextField
                 id="brandUrl"
                 label="Brand Website or Social Link"
                 type="url"
                 placeholder="https://www.yourbrand.com"
               />
+              <p className="type-body-sm text-on-surface-variant">
+                Share your website or brand profile to help us understand your
+                collection and design direction.
+              </p>
               <div className="space-y-2">
                 <label className={labelClass} htmlFor="specNotes">
                   Materials, Sizing &amp; Other Notes (optional)
@@ -343,14 +513,24 @@ export function QuoteForm() {
                   placeholder="Preferred leather and finish, colours, sole type, sizing, or a target price, if you have them."
                   className={inputClass}
                 />
+                <p className="type-body-sm text-on-surface-variant">
+                  Include any additional details about leather preferences,
+                  colours, finishes, fit requirements or other specifications.
+                </p>
               </div>
               <QuoteAttachments controller={attachments} disabled={pending} />
             </div>
           </div>
         </details>
 
-        {error && !submitted && <p role="alert" className="type-body-sm text-on-surface">{error}</p>}
-        <p role="status" className="sr-only">{pending ? "Submitting enquiry…" : ""}</p>
+        {error && !submitted && (
+          <p role="alert" className="type-body-sm text-on-surface">
+            {error}
+          </p>
+        )}
+        <p role="status" className="sr-only">
+          {pending ? "Submitting enquiry…" : ""}
+        </p>
         <div className="pt-2 space-y-4">
           <button
             type="submit"
@@ -361,23 +541,32 @@ export function QuoteForm() {
             <Icon name="arrow_forward" className="text-[18px]" />
           </button>
           <p className="type-body-sm text-on-surface-variant text-center sm:text-left">
-            Fields marked * are required. Share as much or as little as you have.
+            Fields marked * are required. All footwear specifications are
+            optional at this stage.
           </p>
         </div>
       </form>
 
       {submitted && (
-        <div ref={confirmationRef} role="status" className="mt-8 p-6 bg-surface-container-low text-on-surface space-y-4">
+        <div
+          ref={confirmationRef}
+          role="status"
+          className="mt-8 p-6 bg-surface-container-low text-on-surface space-y-4"
+        >
           <div className="flex items-center gap-3 text-secondary">
             <Icon name="task_alt" className="text-[28px]" />
             <span className="type-headline-sm">Enquiry Submitted</span>
           </div>
           <p className="type-body-md text-on-surface-variant leading-relaxed">
-            Thank you for contacting Mahikaar. Your enquiry has been accepted for sending. Our team will review
-            your requirements and get back to you regarding feasibility, pricing and estimated
-            timelines.
+            Thank you for contacting Mahikaar. Your enquiry has been accepted
+            for sending. Our team will review your requirements and get back to
+            you regarding feasibility, pricing and estimated timelines.
           </p>
-          <button type="button" onClick={startNewEnquiry} className="action-secondary">
+          <button
+            type="button"
+            onClick={startNewEnquiry}
+            className="action-secondary"
+          >
             Start New Enquiry
           </button>
         </div>

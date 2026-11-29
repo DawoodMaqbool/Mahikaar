@@ -16,9 +16,9 @@ export function PortfolioIntro() {
           <Eyebrow>Footwear Portfolio</Eyebrow>
           <h1 className="type-headline-xl text-on-surface measure-headline">Reference Styles, Made to Order</h1>
           <p className="type-body-lg text-on-surface-variant measure-intro">
-            Customisable footwear references for brands, boutiques and private-label businesses.
-            Colours shown are examples, and digital previews are labelled as such. Materials and
-            customisation are confirmed for each project.
+            Explore our collection of Goodyear welted footwear, where traditional craftsmanship
+            meets timeless design. Each style serves as a starting point for your brand, with
+            leather selections, colours and customisation tailored to your requirements.
           </p>
         </div>
         <div className="lg:col-span-5 min-w-0 space-y-8 lg:pt-10">
