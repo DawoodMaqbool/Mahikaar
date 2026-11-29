@@ -6,51 +6,54 @@ const stages = [
   {
     icon: "draw",
     title: "Share Your Requirements",
-    text: "Share an existing design reference, technical pack, physical sample or custom footwear idea. We discuss the intended collection, order quantity, size assortment and branding requirements.",
+    text: "Share your design references, technical pack, physical sample or original footwear concept. We discuss your intended collection, order quantities, size assortment, design preferences and branding requirements.",
     footnote: "Your Brief",
   },
   {
     icon: "palette",
     title: "Design & Material Selection",
-    text: "Agree the shoe design, leather, colours, sole, finishing, accessories and branding. Material availability, suitability, specifications and pricing are confirmed before proceeding.",
-    footnote: "Agreed Before Production",
+    text: "Together, we establish the footwear design, leather selection, colours, soles, finishing details, accessories and branding. Material availability, technical feasibility, specifications and pricing are confirmed before proceeding.",
+    footnote: "Specifications Agreed",
   },
   {
     icon: "content_cut",
     title: "Sample Development",
-    text: "Our workshop develops a physical sample to the agreed design and specifications for your review.",
+    text: "Our workshop creates a physical sample based on the agreed design and specifications, allowing you to evaluate materials, construction and finish before committing to bulk production.",
     footnote: "Your Sample",
   },
   {
     icon: "verified",
     title: "Sample Review & Approval",
-    text: "You review the physical sample and confirm the design, fit, leather, finishing and other agreed specifications. Any required adjustments are discussed before bulk production.",
+    text: "Review the sample for design accuracy, fit, leather quality, finishing and construction details. Any necessary refinements are discussed and agreed before production begins.",
     footnote: "Your Approval",
   },
   {
     icon: "inventory_2",
     title: "Made-to-Order Production",
-    text: "Once the sample and specifications are approved and the commercial arrangements are in place, our craftsmen produce your order by hand, using Goodyear welted construction.",
+    text: "Following sample approval and confirmation of commercial arrangements, our craftsmen begin producing your order using hand-executed Goodyear welt construction. Each pair is made according to the approved design and agreed specifications.",
     footnote: "Made to Order",
   },
   {
     icon: "fact_check",
     title: "Production Supervision & Quality Inspection",
-    text: "Our team oversees production throughout, from pattern cutting to final finishing. Both our team and our workshop review the completed order against the approved sample and agreed specifications.",
+    text: "Our team remains involved throughout manufacturing, from pattern cutting and leather preparation to construction and final finishing. Mahikaar team inspect the completed order against the approved sample and specifications.",
     footnote: "Throughout Production",
     href: `${routes.manufacturing}#quality-review`,
   },
   {
     icon: "local_shipping",
     title: "Final Review & Dispatch",
-    text: "The completed order undergoes its final review, after which shipping and dispatch arrangements are confirmed.",
+    text: "Following the final quality review, your completed order is prepared for shipment. Packaging, shipping arrangements and dispatch details are confirmed for each project.",
     footnote: "Arranged per Order",
   },
 ];
 
 export function OrderingJourney() {
   return (
-    <section id="how-it-works" className="w-full bg-surface section-standard scroll-mt-20">
+    <section
+      id="how-it-works"
+      className="w-full bg-surface section-standard scroll-mt-20"
+    >
       <Container>
         <div className="measure-body mb-10 lg:mb-12 space-y-4">
           <p className="type-eyebrow uppercase text-secondary">How It Works</p>
@@ -58,8 +61,9 @@ export function OrderingJourney() {
             From Enquiry to Dispatch
           </h2>
           <p className="type-body-md text-on-surface-variant leading-relaxed">
-            One clear process in seven stages. Order quantities, sampling and production
-            timelines are set out under Minimum Orders &amp; Production Timelines below.
+            A structured seven-stage process, from your initial brief to the
+            finished order. Each stage is coordinated with your brand to ensure
+            clarity in specifications, production and quality expectations.
           </p>
         </div>
 
@@ -73,8 +77,12 @@ export function OrderingJourney() {
                 {String(index + 1).padStart(2, "0")}
               </span>
               <div className="md:col-span-8 min-w-0">
-                <h3 className="type-headline-sm text-on-surface mb-3">{stage.title}</h3>
-                <p className="type-body-md text-on-surface-variant measure-body">{stage.text}</p>
+                <h3 className="type-headline-sm text-on-surface mb-3">
+                  {stage.title}
+                </h3>
+                <p className="type-body-md text-on-surface-variant measure-body">
+                  {stage.text}
+                </p>
                 {stage.href && (
                   <Link
                     href={stage.href}

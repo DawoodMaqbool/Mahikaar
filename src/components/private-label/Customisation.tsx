@@ -4,32 +4,32 @@ const additionalOptions = [
   {
     icon: "layers",
     title: "Sole Type & Colour",
-    text: "Sole construction and colour chosen to suit the design.",
+    text: "Sole specifications and colour options selected to complement your footwear design.",
   },
   {
     icon: "gesture",
     title: "Thread Colour & Type",
-    text: "Stitching thread selected to match or contrast with the leather.",
+    text: "Stitching details customised to coordinate with or contrast against the selected leather.",
   },
   {
     icon: "hardware",
     title: "Buckles & Accessories",
-    text: "Buckles and other accessories, where they suit the design.",
+    text: "Selected buckles and accessories to suit the design and construction requirements.",
   },
   {
     icon: "palette",
     title: "Leather & Colour Choices",
-    text: "Leather, colour and finish agreed from the material options above.",
+    text: "Leather types, colours and finishes selected according to the intended collection.",
   },
   {
     icon: "inventory_2",
     title: "Branded Packaging",
-    text: "Branded shoe boxes and dust bags can be discussed separately, with available options and costs confirmed for each project.",
+    text: "Custom shoe boxes and dust bags may be arranged separately, subject to available options and agreed costs.",
   },
   {
     icon: "tune",
     title: "Other Design Adjustments",
-    text: "Further feasible adjustments to a style, discussed against your brief.",
+    text: "Additional design refinements can be discussed according to technical feasibility and production requirements.",
   },
 ];
 
@@ -48,9 +48,10 @@ export function Customisation() {
             Private Label &amp; Customisation
           </h2>
           <p className="type-body-md text-on-surface-variant">
-            Client branding and selected customisation options can be arranged
-            for each project. Availability, feasibility and any additional costs
-            are confirmed before production begins.
+            Your footwear collection should reflect your brand&apos;s identity. We
+            accommodate client branding and selected design customisations, from
+            leather and stitching choices to sole finishes and accessories.
+            Specifications are reviewed and agreed before production.
           </p>
         </div>
 
@@ -63,8 +64,10 @@ export function Customisation() {
               Client Logo Application
             </h3>
             <p className="type-body-sm text-on-surface-variant leading-relaxed">
-              Applying your logo is included in the usual price. Placement and
-              method, such as on the insole, are confirmed for each design.
+              Your brand&apos;s logo can be incorporated into the footwear at no
+              additional charge under our usual pricing. Placement and
+              application methods, including insole branding, are confirmed
+              according to the design.
             </p>
           </div>
         </div>
@@ -94,9 +97,10 @@ export function Customisation() {
         </div>
 
         <p className="measure-body type-body-sm text-on-surface-variant leading-relaxed">
-          Not every option is available for every design. Special materials and
-          extraordinary requirements may involve additional costs, which are
-          agreed with you before production.
+          Standard customisations are generally accommodated within the usual
+          pricing. Specialist materials, branded packaging and exceptional
+          requirements may involve additional costs, confirmed before
+          production.
         </p>
       </Container>
     </section>

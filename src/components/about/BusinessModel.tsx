@@ -6,15 +6,15 @@ import { routes } from "@/lib/site";
 const points = [
   {
     title: "What We Do",
-    text: "We develop made-to-order Goodyear welted leather footwear for brands, boutiques, retailers and private-label businesses, working from reference styles or a buyer’s own design brief.",
+    text: "We specialise in made-to-order Goodyear welted leather footwear for international menswear brands, boutiques, retailers and private-label businesses. Whether working from one of our reference styles or developing a client's own design, we focus on translating each brief into footwear that reflects the intended collection.",
   },
   {
     title: "How We Work",
-    text: "Our team discusses your requirements and agrees the materials, fit, finishing and branding with you. Our craftsmen make each pair by hand in our workshop, with our team involved from pattern cutting through to the completed shoe.",
+    text: "Every project begins with an understanding of your design, materials, fit and branding requirements. Our team coordinates the agreed specifications and remains present throughout production, while skilled craftsmen undertake the shoemaking process. From initial preparation to final finishing, communication and quality oversight remain central to our approach.",
   },
   {
     title: "What You Can Expect",
-    text: "Clear communication about specifications, material availability and timelines. Completed footwear is reviewed against the approved sample and agreed specifications before dispatch.",
+    text: "A considered and transparent approach to footwear production, with clear communication about materials, specifications and indicative timelines. Mahikaar team review the completed order against the approved sample and agreed requirements before dispatch.",
   },
 ];
 
@@ -24,14 +24,23 @@ export function BusinessModel() {
       <Container className="space-y-12">
         <div className="measure-body space-y-4">
           <Eyebrow>Working With Mahikaar</Eyebrow>
-          <h2 className="type-headline-lg text-on-surface">From Your Brief to the Finished Shoe</h2>
+          <h2 className="type-headline-lg text-on-surface">
+            From Your Vision to the Finished Shoe
+          </h2>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-10 gap-y-10">
           {points.map((point) => (
-            <div key={point.title} className="min-w-0 border-t border-outline-variant pt-6 space-y-4">
-              <h3 className="type-headline-sm text-on-surface">{point.title}</h3>
-              <p className="type-body-md text-on-surface-variant">{point.text}</p>
+            <div
+              key={point.title}
+              className="min-w-0 border-t border-outline-variant pt-6 space-y-4"
+            >
+              <h3 className="type-headline-sm text-on-surface">
+                {point.title}
+              </h3>
+              <p className="type-body-md text-on-surface-variant">
+                {point.text}
+              </p>
             </div>
           ))}
         </div>

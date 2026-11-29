@@ -9,12 +9,21 @@ type InquiryCtaProps = {
   consultationHref?: string;
   /** The Contact page already shows its details directly below, so it hides the Contact Us button. */
   showContactLink?: boolean;
+  /** Copy overrides; the defaults are the Home page wording. */
+  heading?: string;
+  body?: string;
+  note?: string;
+  footnote?: string;
 };
 
 export function InquiryCta({
   headingLevel: Heading = "h2",
   consultationHref = routes.contact,
   showContactLink = true,
+  heading = "Start Your Enquiry.",
+  body = "Tell us about your range. We will discuss styles, materials, customisation and quantities with you.",
+  note = "Not ready with a technical pack? Start with a design reference or a short description.",
+  footnote = "Shipping is arranged per order.",
 }: InquiryCtaProps) {
   return (
     <section className="w-full bg-ink text-surface section-standard border-t border-outline-variant/20">
@@ -23,11 +32,10 @@ export function InquiryCta({
           <div className="lg:col-span-8 space-y-6">
             <Eyebrow tone="dark">B2B Enquiries</Eyebrow>
             <Heading className="type-headline-lg tracking-tight text-surface">
-              Start Your Enquiry.
+              {heading}
             </Heading>
             <p className="type-body-md text-outline-variant max-w-2xl leading-relaxed">
-              Tell us about your range. We will discuss styles, materials, customisation and
-              quantities with you.
+              {body}
             </p>
           </div>
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-4">
@@ -46,13 +54,13 @@ export function InquiryCta({
               </Link>
             )}
             <p className="type-body-sm text-outline-variant leading-relaxed">
-              Not ready with a technical pack? Start with a design reference or a short description.
+              {note}
             </p>
           </div>
         </div>
 
         <p className="mt-16 pt-8 border-t border-surface/10 text-outline-variant type-body-sm">
-          Shipping is arranged per order.
+          {footnote}
         </p>
       </Container>
     </section>

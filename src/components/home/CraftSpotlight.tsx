@@ -45,15 +45,15 @@ export function CraftSpotlight() {
 
           <div className="lg:col-span-6 min-w-0 space-y-8">
             <div>
-              <Eyebrow className="mb-3">Goodyear Welted Construction</Eyebrow>
+              <Eyebrow className="mb-3">Where Heritage Meets Craftsmanship</Eyebrow>
               <h2 className="type-headline-lg text-on-surface">
                 The Goodyear Welt, Made by Hand.
               </h2>
             </div>
             <p className="type-body-md text-on-surface-variant leading-relaxed">
-              In Goodyear welted construction, the upper is stitched to a leather welt, and the
-              welt is then stitched to the sole. Our craftsmen carry out each of these stages by
-              hand.
+              From leather selection and pattern cutting to hand-stitching the welt and final
+              finishing, each stage reflects the skill of our craftsmen and attention to the
+              approved design.
             </p>
 
             <ol className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-6 pt-4 border-t border-outline-variant/30">

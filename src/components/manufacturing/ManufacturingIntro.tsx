@@ -1,30 +1,30 @@
 import { Container } from "@/components/ui/Container";
 
 const capacity = [
-  { label: "Minimum Order", value: "12 Pairs", note: "Per design & colour" },
-  { label: "Bulk Production", value: "2–4 Weeks", note: "After sample approval" },
+  { label: "Minimum Order", value: "12 Pairs", note: "Per design and colour." },
+  { label: "Bulk Production", value: "2–4 Weeks", note: "Following sample approval and confirmation of production arrangements." },
 ];
 
 const blueprint = [
   {
     icon: "architecture",
     title: "Sizing & Fit",
-    text: "Standard UK size references from 6–12. Other sizing and fit requirements can be discussed for individual projects.",
+    text: "Standard UK sizes 6–12, with mixed size assortments and half sizes available. Additional sizing and fit requirements can be discussed for individual projects.",
   },
   {
     icon: "verified",
     title: "Hand-Stitched Welt",
-    text: "Goodyear welted construction, carried out by hand throughout.",
+    text: "Traditional Goodyear welted construction, with the welt stitched by hand using established shoemaking techniques.",
   },
   {
     icon: "history_edu",
     title: "Our Workshop",
-    text: "Our shoemaking team makes your footwear in our workshop, overseen throughout.",
+    text: "Skilled craftsmen carry out each stage of footwear construction, with ongoing supervision and quality review by the Mahikaar team.",
   },
   {
     icon: "diamond",
     title: "Material Selection",
-    text: "A range of leathers and finishes, discussed per project.",
+    text: "Carefully selected leathers, textures and finishes, chosen according to each design's requirements and material availability.",
   },
 ];
 
@@ -40,12 +40,16 @@ export function ManufacturingIntro() {
               </span>
             </div>
             <h1 className="type-headline-xl text-on-surface measure-headline">
-              How We Make Goodyear Welted Footwear
+              Where Heritage Meets Craftsmanship
             </h1>
             <p className="type-body-lg text-on-surface-variant measure-intro">
-              In our Lahore workshop, our craftsmen cut, prepare, last and construct footwear by hand.
-              Our team remains involved throughout the process, from the initial pattern to final
-              inspection.
+              Rooted in traditional shoemaking techniques, our Goodyear welted footwear is crafted
+              by hand with precision, patience and attention to detail. At our workshop, skilled
+              craftsmen transform carefully selected leather into finished footwear through a
+              series of considered processes. From preparing the first pattern to stitching the
+              welt and completing the final polish, each stage reflects the discipline of
+              traditional shoemaking. The Mahikaar team remains involved throughout production,
+              reviewing construction, finishing and quality against the agreed specifications.
             </p>
           </div>
 

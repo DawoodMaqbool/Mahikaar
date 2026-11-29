@@ -11,11 +11,12 @@ export function PrivateLabelCta() {
             Start a Project
           </p>
           <h2 className="type-headline-lg text-on-surface">
-            Request a quotation or discuss your project.
+            Let&apos;s Discuss Your Footwear Collection
           </h2>
           <p className="type-body-lg text-on-surface-variant measure-intro">
-            Tell us about your designs, materials and quantities, and our team will come back to
-            you with the next steps.
+            Share your designs, preferred materials, branding requirements and estimated order
+            quantities. Our team will review your enquiry and discuss the next steps for
+            developing your collection.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
             <Link

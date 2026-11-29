@@ -5,31 +5,31 @@ const faqs = [
     topic: "Minimum Order Quantity",
     question: "What is your minimum order quantity?",
     answer:
-      "Our minimum production run begins at 12 pairs per design/article and colour, with mixed sizes permitted. Standard UK size references are available from 6–12, and other sizing and fit requirements can be discussed for individual projects.",
+      "Our minimum order is 12 pairs per design/article and colour, with mixed sizes permitted within the batch. Standard UK sizes range from 6–12, including half sizes. Other sizing and fit requirements can be discussed for individual projects.",
   },
   {
     topic: "Lead Times",
-    question: "What is the delivery turnaround?",
+    question: "What is the production turnaround?",
     answer:
-      "Sample development typically takes approximately 2–3 weeks. Once your team has approved the sample and specifications and commercial arrangements are agreed, bulk production takes approximately 2–4 weeks, depending on seasonal demand. Production timelines begin once the required advance and agreed production specifications are in place. Timelines are approximate and depend on the design and material availability.",
+      "Sample development typically takes 2–3 weeks following confirmation of the design and materials. Bulk production generally takes 2–4 weeks after sample approval, agreement of specifications and receipt of the required advance payment. Timelines are indicative and may vary depending on design complexity, material availability and seasonal demand. Shipping and delivery timelines are confirmed separately for each order.",
   },
   {
     topic: "Leather Options",
     question: "Which leathers can you work with?",
     answer:
-      "A range of leather types, textures, colours and finishes can be discussed according to your design and its intended use. Availability, specifications and pricing are confirmed against order quantity and sourcing requirements. See the Private Label page for the material options.",
+      "We offer a range of leather types, textures and finishes, including vegetable-tanned, milled, aniline and pull-up leather. Additional materials, colours and specialist finishes can be discussed according to your design requirements. Availability, suitability and any additional costs are confirmed before production. See the Private Label page for the material options.",
   },
   {
     topic: "Branding & Customisation",
     question: "Can you produce footwear under our brand?",
     answer:
-      "Yes. Applying your logo is included in the usual price. Selected customisation options, such as hardware, or material and colour choices, can be arranged for each project, and branded shoe boxes and dust bags can be discussed separately. Availability, feasibility and any additional costs are confirmed before production begins.",
+      "Yes. We offer private-label footwear manufacturing, with client logo application included in our usual pricing. Selected customisations, including leather choices, stitching, sole finishes and accessories, can be arranged according to the design. Branded shoe boxes, dust bags and exceptional material requirements can be discussed separately, with any additional costs confirmed in advance.",
   },
   {
     topic: "Enquiry Process",
     question: "What happens after I send an enquiry?",
     answer:
-      "Share your design reference and your requirements for quantities, sizes, colours, materials, and branding. We then confirm feasibility, material availability, pricing, and estimated timelines. Once the specifications and commercial terms are agreed, we proceed with your sample and order.",
+      "Our team reviews your design references, intended quantities, sizing, materials and branding requirements. We then discuss production feasibility, material availability, pricing and indicative timelines. Once the specifications and commercial arrangements are agreed, we proceed with sample development and the subsequent approval process.",
   },
 ];
 
@@ -44,7 +44,7 @@ export function ContactFaq() {
             </h2>
           </div>
           <p className="type-body-sm text-on-surface-variant max-w-md">
-            Answers on minimum quantities, lead times, materials and branding.
+            Find answers to common questions about minimum quantities, production timelines, materials, customisation and the enquiry process.
           </p>
         </div>
 

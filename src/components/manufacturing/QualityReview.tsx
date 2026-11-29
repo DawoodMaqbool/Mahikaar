@@ -7,7 +7,7 @@ const stages = [
     points: [
       "Pattern and design accuracy",
       "Correct leather selection",
-      "Cutting accuracy",
+      "Cutting precision",
       "Component consistency",
     ],
   },
@@ -15,48 +15,59 @@ const stages = [
     title: "Upper Preparation & Stitching",
     points: [
       "Leather panel alignment",
-      "Stitching quality and consistency",
-      "Brogue perforations and decorative patterns",
-      "Overall upper workmanship",
+      "Stitching consistency and workmanship",
+      "Brogue perforations and decorative detailing",
+      "Overall upper construction",
     ],
   },
   {
-    title: "Lasting & Goodyear Welted Construction",
+    title: "Lasting & Welt Construction",
     points: [
       "Shoe shape and proportions",
-      "Construction consistency",
+      "Lasting consistency",
       "Welt stitching and visible workmanship",
-      "Alignment with the approved design",
+      "Alignment with approved specifications",
     ],
   },
   {
     title: "Sole & Heel Finishing",
-    points: ["Sole attachment", "Heel alignment", "Edge finishing", "Overall finishing quality"],
+    points: [
+      "Sole attachment",
+      "Heel positioning and alignment",
+      "Edge and waist finishing",
+      "Overall construction and finishing quality",
+    ],
   },
   {
     title: "Final Inspection",
     points: [
-      "Left and right shoe consistency",
+      "Consistency between left and right shoes",
       "Overall shape and appearance",
       "Leather surface and finishing",
-      "Branding and sizing",
-      "Consistency with the approved sample and agreed specifications",
+      "Branding and size accuracy",
+      "Conformity with the approved sample and agreed specifications",
     ],
   },
 ];
 
 export function QualityReview() {
   return (
-    <section id="quality-review" className="w-full bg-surface section-standard scroll-mt-24">
+    <section
+      id="quality-review"
+      className="w-full bg-surface section-standard scroll-mt-24"
+    >
       <Container className="space-y-12">
         <div className="measure-body space-y-4">
           <Eyebrow>Our Quality Inspection</Eyebrow>
-          <h2 className="type-headline-lg text-on-surface">Inspected at Every Stage.</h2>
+          <h2 className="type-headline-lg text-on-surface">
+            Attention to Detail at Every Stage
+          </h2>
           <p className="type-body-md text-on-surface-variant leading-relaxed">
-            Our team remains involved throughout production, reviewing each stage from pattern
-            cutting to final finishing. Every completed pair is checked against the approved
-            sample and agreed specifications before dispatch.
-            Our workshop and our team both review the completed order before it leaves.
+            Quality is considered throughout the shoemaking process, not only
+            when a pair is complete. Our workshop reviews workmanship during
+            production, while the Mahikaar team remains involved in checking
+            construction details and consistency with the approved
+            specifications.
           </p>
         </div>
 
@@ -69,11 +80,16 @@ export function QualityReview() {
               <span className="type-headline-md text-secondary">
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <h3 className="type-headline-sm text-on-surface">{stage.title}</h3>
+              <h3 className="type-headline-sm text-on-surface">
+                {stage.title}
+              </h3>
               <ul className="space-y-2 type-body-sm text-on-surface-variant leading-relaxed">
                 {stage.points.map((point) => (
                   <li key={point} className="flex items-start gap-2">
-                    <span aria-hidden="true" className="mt-2 w-1 h-1 rounded-full bg-secondary shrink-0" />
+                    <span
+                      aria-hidden="true"
+                      className="mt-2 w-1 h-1 rounded-full bg-secondary shrink-0"
+                    />
                     <span>{point}</span>
                   </li>
                 ))}

@@ -3,23 +3,23 @@ import { Container } from "@/components/ui/Container";
 const terms = [
   {
     label: "Minimum Order",
-    value: "12 pairs",
+    value: "12 Pairs",
     text: "Per design/article and colour.",
   },
   {
     label: "Sizes",
-    value: "UK 6–12 standard",
-    text: "Mixed and half sizes are permitted within an order. Other sizing can be discussed for individual projects.",
+    value: "UK 6–12 Standard",
+    text: "Mixed sizes and half sizes are available within an order. Other sizing requirements can be discussed.",
   },
   {
     label: "Sample Development",
-    value: "Approx. 2–3 weeks",
-    text: "From agreement of the design and materials.",
+    value: "Approximately 2–3 Weeks",
+    text: "Following confirmation of the design and materials.",
   },
   {
     label: "Bulk Production",
-    value: "Approx. 2–4 weeks",
-    text: "Subject to seasonal demand.",
+    value: "Approximately 2–4 Weeks",
+    text: "Following sample approval and confirmation of production arrangements, subject to workshop capacity and seasonal demand.",
   },
 ];
 
@@ -54,12 +54,13 @@ export function CommercialTerms() {
 
         <div className="measure-body space-y-3 type-body-sm text-on-surface-variant leading-relaxed">
           <p>
-            Bulk production begins after the sample and specifications are approved, the commercial
-            arrangements are agreed and the required advance is received.
+            Bulk production begins once the specifications, sample and commercial arrangements are
+            approved and the required advance payment has been received.
           </p>
           <p>
-            Timelines are indicative and depend on the design, material availability and seasonal
-            demand. Shipping and delivery are agreed for each order.
+            All timelines are indicative and depend on design complexity, material availability and
+            seasonal demand. Shipping arrangements and delivery expectations are confirmed for each
+            order.
           </p>
         </div>
       </Container>

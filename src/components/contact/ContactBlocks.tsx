@@ -8,15 +8,15 @@ import { Icon } from "@/components/ui/Icon";
 const commitments = [
   {
     title: "Sample Approval",
-    text: "Production begins only after your sample and specifications are approved.",
+    text: "Bulk production proceeds only after your team has approved the sample and agreed specifications.",
   },
   {
     title: "Specification Review",
-    text: "We review your technical packs, references, and specifications with you before work begins, so your requirements are understood clearly and accurately.",
+    text: "We review your design references, technical packs, materials and production requirements with you before proceeding, ensuring specifications are clearly understood and agreed.",
   },
   {
     title: "Shipping & Delivery",
-    text: "Shipping and delivery arrangements are discussed and agreed for each order.",
+    text: "Shipping arrangements, delivery expectations and related details are discussed and confirmed individually for each order.",
   },
 ];
 
@@ -46,7 +46,7 @@ export function ContactDetails({
   showLocation = false,
 }: {
   className?: string;
-  /** The Contact page states where the workshop is; the quote sidebar does not repeat it. */
+  /** Selects the Contact page wording, which also states where the workshop is; the quote sidebar keeps its own copy. */
   showLocation?: boolean;
 }) {
   return (
@@ -57,7 +57,9 @@ export function ContactDetails({
       <div className="space-y-3">
         <h2 className="type-headline-sm text-on-surface">Private Label Enquiries</h2>
         <p className="type-body-sm text-on-surface-variant leading-relaxed">
-          Enquiries are handled directly by our private-label desk.{showLocation && " Our workshop is in Lahore, Pakistan."}
+          {showLocation
+            ? "Our team handles enquiries directly, coordinating design requirements, production details and communication throughout your project. Our workshop is located in Lahore, Pakistan."
+            : "Our team handles private-label enquiries directly, coordinating discussions about designs, materials, production and project requirements."}
         </p>
       </div>
       <div className="space-y-2 pt-2">
@@ -76,11 +78,10 @@ export function ContactDetails({
         </p>
       </div>
       <div id="visits" className="pt-4 bg-surface p-4 shadow-xs space-y-2 scroll-mt-24">
-        <h3 className="type-label-md uppercase tracking-wider text-secondary">Workshop Visits</h3>
+        <h3 className="type-label-md uppercase tracking-wider text-secondary">Photos, Videos &amp; Samples</h3>
         <p className="type-body-sm text-on-surface-variant">
-          Prospective buyers may be able to visit our workshop, subject to prior arrangement
-          and availability. Video calls, photographs, videos and physical samples are also
-          available.
+          Video calls, workshop photographs, production videos and physical samples are
+          available as ways to review our footwear and discuss requirements.
         </p>
       </div>
     </div>

@@ -17,9 +17,9 @@ export function HomeHero() {
             <span className="italic">Made for Your Brand.</span>
           </h1>
           <p className="type-body-md text-on-surface-variant measure-intro">
-            Hand-executed leather footwear for international brands, boutiques and retailers.
-            Develop your own design or begin with our reference styles, with materials and
-            client branding agreed for your order.
+            Made-to-order Goodyear welted leather footwear for international brands, boutiques
+            and retailers. Our workshop combines traditional shoemaking techniques with
+            considered materials and client-specific design requirements.
           </p>
           <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3 items-stretch sm:items-start lg:items-stretch xl:items-start pt-2">
             <Link href={routes.quote} className="action-primary">Request a Quote</Link>

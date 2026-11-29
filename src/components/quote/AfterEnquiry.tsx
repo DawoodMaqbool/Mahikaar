@@ -11,17 +11,14 @@ export function AfterEnquiry() {
             What Happens After Your Enquiry?
           </h2>
           <p className="type-body-lg text-on-surface-variant leading-relaxed">
-            Our team reviews your requirements and gets in touch to discuss
-            feasibility, material availability, pricing and estimated timelines.
-            Production proceeds after sample approval and agreement on the
-            specifications and commercial terms.
+            Our team reviews your requirements and follows up to discuss design
+            feasibility, material availability, pricing and indicative
+            production timelines. Production begins after sample approval and
+            agreement on the specifications and commercial terms..
           </p>
           <p className="type-body-sm text-on-surface-variant">
             Questions about minimum quantities, lead times or materials?{" "}
-            <Link
-              href={routes.contact}
-              className="editorial-link"
-            >
+            <Link href={routes.contact} className="editorial-link">
               See our FAQ on the Contact page
             </Link>
             .

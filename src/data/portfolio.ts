@@ -63,7 +63,7 @@ export const portfolioFilters: PortfolioFilter[] = [
 ];
 
 export const customizationNote =
-  "Client branding and selected customisation options can be arranged for each project. Availability, feasibility and any additional costs are confirmed before production begins. Final specifications are agreed during sampling, and bulk production proceeds after sample approval.";
+  "Selected leather, colour, sole, stitching and branding options are discussed for each order. Client logo application is included in the usual price; specialist requirements are confirmed separately.";
 
 export const portfolioSpecimens: PortfolioSpecimen[] = [
   {
